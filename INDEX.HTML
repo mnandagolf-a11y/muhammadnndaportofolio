@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio Website Muhammad Nanda - Mahasiswa D4 Bisnis Digital Politeknik Negeri Banjarmasin" />
+  <title>Personal Portfolio | Muhammad Nanda</title>
+  <!-- Menghubungkan file CSS utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar-wrapper">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#home" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Muhammad Nanda</span>
+      </a>
+
+      <!-- Tombol hamburger untuk tampilan smartphone -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Daftar menu navigasi (5 bagian utama sesuai PRD) -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#pesan" class="nav-link">Pesan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HOME SECTION ================= -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge-pill">D4 Bisnis Digital • Politeknik Negeri Banjarmasin</span>
+          <h1 class="hero-title">
+            Halo, Saya <span class="text-accent">Muhammad Nanda</span>
+          </h1>
+          <p class="hero-subtitle">
+            Mahasiswa D4 Bisnis Digital • Digital Marketing &amp; Communication Enthusiast
+          </p>
+          <p class="hero-description">
+            Halo, saya Muhammad Nanda, mahasiswa Program Studi D4 Bisnis Digital di Politeknik Negeri Banjarmasin.
+            Saya memiliki ketertarikan dalam bidang digital marketing, komunikasi, kepemimpinan, dan pengembangan bisnis berbasis teknologi.
+            Saya senang mempelajari hal baru, membangun relasi, serta mengembangkan kemampuan untuk menghadapi tantangan di era digital.
+          </p>
+
+          <!-- Tag keterampilan & minat utama -->
+          <div class="hero-tags" aria-label="Keahlian Utama">
+            <span class="tag">Digital Marketing</span>
+            <span class="tag">Public Speaking</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Leadership</span>
+          </div>
+
+          <!-- Tombol ajakan -->
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">About Me</a>
+            <a href="assets/cv.pdf" class="btn btn-outline" download="CV-Muhammad-Nanda.pdf">
+              <!-- Ikon unduh sederhana (inline SVG) -->
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <!-- Foto profil -->
+        <div class="hero-image-wrapper reveal">
+          <div class="hero-photo-frame">
+            <img
+              src="profile.jpeg"
+              alt="Foto profil Muhammad Nanda"
+              class="hero-photo"
+            />
+          </div>
+          <div class="hero-floating-card">
+            <strong>Politeknik Negeri Banjarmasin</strong>
+            <span>Banjarbaru, Kalimantan Selatan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Tentang Saya</span>
+          <h2 class="section-title">Profil &amp; Perjalanan Pengembangan Diri</h2>
+          <p class="section-lead">
+            Mengenal lebih dekat latar belakang, pendidikan, serta pengalaman organisasi dan kerja saya.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Kartu Profil Pribadi & Latar Belakang -->
+          <article class="card reveal">
+            <h3 class="card-heading">Profil Pribadi</h3>
+            <ul class="info-list">
+              <li><span class="info-label">Nama</span><span class="info-value">Muhammad Nanda</span></li>
+              <li><span class="info-label">Asal</span><span class="info-value">Banjarbaru, Kalimantan Selatan</span></li>
+              <li><span class="info-label">Pendidikan</span><span class="info-value">Politeknik Negeri Banjarmasin</span></li>
+              <li><span class="info-label">Program Studi</span><span class="info-value">D4 Bisnis Digital</span></li>
+            </ul>
+
+            <h3 class="card-heading mt-md">Latar Belakang</h3>
+            <p class="body-text">
+              Muhammad Nanda merupakan mahasiswa yang memiliki ketertarikan terhadap perkembangan teknologi digital, komunikasi, dan dunia bisnis.
+              Dalam proses pengembangan diri, saya aktif mengikuti berbagai kegiatan organisasi dan kegiatan pengembangan kemampuan kepemimpinan serta komunikasi.
+            </p>
+            <p class="body-text">
+              Saya juga memiliki pengalaman dalam kegiatan Duta Kampus Poliban dan Duta Genre Kabupaten Tapin.
+              Pengalaman tersebut membantu mengembangkan kemampuan public speaking, kerja sama tim, kepemimpinan, dan membangun relasi dengan berbagai kalangan.
+            </p>
+          </article>
+
+          <!-- Kartu Pendidikan & Pengalaman -->
+          <div class="about-stack">
+            <article class="card reveal">
+              <h3 class="card-heading">Pendidikan</h3>
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <span class="timeline-badge">Saat Ini</span>
+                  <div>
+                    <h4>Politeknik Negeri Banjarmasin</h4>
+                    <p>Program Studi D4 Bisnis Digital</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-badge">2022–2025</span>
+                  <div>
+                    <h4>SMAN 4 Banjarbaru</h4>
+                    <p>Pendidikan Menengah Atas</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <h3 class="card-heading">Pengalaman &amp; Organisasi</h3>
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Magang di Telkomsel</h4>
+                    <p>Pengalaman magang industri dalam lingkungan kerja profesional.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Freelance Vendor Videobooth Darpana.Moment</h4>
+                    <p>Terlibat langsung dalam operasional layanan kreatif dan interaksi klien.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Freelance Vendor Livro.Visuale (Tim Marketing)</h4>
+                    <p>Berperan dalam strategi pemasaran, promosi, dan komunikasi brand.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div>
+                    <h4>Duta Kampus Poliban &amp; Duta Genre Kabupaten Tapin</h4>
+                    <p>Mengasah kemampuan public speaking, kepemimpinan, dan relasi publik.</p>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Keahlian</span>
+          <h2 class="section-title">Keterampilan Utama</h2>
+          <p class="section-lead">
+            Kombinasi kemampuan bisnis digital, komunikasi, dan kepemimpinan yang terus dikembangkan melalui studi dan pengalaman lapangan.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </div>
+            <h3>Digital Marketing</h3>
+            <p>
+              Memiliki ketertarikan dan kemampuan dalam mempelajari strategi pemasaran digital, promosi, serta pengembangan pemasaran melalui media sosial.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Digital Marketing 85%">
+              <div class="skill-meter-fill" style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 2 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                <line x1="12" y1="19" x2="12" y2="23" />
+                <line x1="8" y1="23" x2="16" y2="23" />
+              </svg>
+            </div>
+            <h3>Public Speaking</h3>
+            <p>
+              Memiliki pengalaman berbicara di depan umum melalui kegiatan Duta Kampus Poliban dan Duta Genre Kabupaten Tapin.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Public Speaking 90%">
+              <div class="skill-meter-fill" style="width: 90%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 3 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3>Communication</h3>
+            <p>
+              Mampu membangun komunikasi yang baik, menyampaikan informasi secara efektif, dan berinteraksi dengan berbagai kalangan.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Communication 90%">
+              <div class="skill-meter-fill" style="width: 90%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 4 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <h3>Leadership</h3>
+            <p>
+              Mengembangkan kemampuan kepemimpinan melalui kegiatan organisasi, kompetisi, dan berbagai aktivitas kampus.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Leadership 85%">
+              <div class="skill-meter-fill" style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 5 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Teamwork</h3>
+            <p>
+              Mampu bekerja sama dengan anggota tim dalam menyelesaikan tugas, kolaborasi proyek, dan mencapai tujuan bersama.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Teamwork 90%">
+              <div class="skill-meter-fill" style="width: 90%;"></div>
+            </div>
+          </article>
+
+          <!-- Skill 6 -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </div>
+            <h3>Social Media Management</h3>
+            <p>
+              Memiliki ketertarikan dalam pengelolaan media sosial dan pembuatan konten kreatif untuk kebutuhan promosi digital.
+            </p>
+            <div class="skill-meter" aria-label="Tingkat keahlian Social Media Management 85%">
+              <div class="skill-meter-fill" style="width: 85%;"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Kontak</span>
+          <h2 class="section-title">Hubungi Saya</h2>
+          <p class="section-lead">
+            Silakan hubungi saya melalui telepon, email, WhatsApp, atau media sosial di bawah ini.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card reveal">
+            <h3 class="card-heading">Informasi Kontak</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Nama</span>
+                <span class="contact-value">Muhammad Nanda</span>
+              </li>
+              <li>
+                <span class="contact-label">Nomor HP</span>
+                <a href="tel:083124457623" class="contact-link">083124457623</a>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:mnandagolf@gmail.com" class="contact-link">mnandagolf@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Alamat</span>
+                <span class="contact-value">
+                  Jl. Golf Komp. Wengga Indah II, Kec. Liang Anggang, Kota Banjarbaru, Provinsi Kalimantan Selatan
+                </span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card reveal contact-actions-card">
+            <h3 class="card-heading">Terhubung Langsung</h3>
+            <p class="body-text">
+              Klik tombol atau ikon di bawah untuk langsung terhubung melalui WhatsApp, Email, Instagram, atau LinkedIn.
+            </p>
+
+            <a
+              href="https://wa.me/6283124457623"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-full"
+            >
+              Chat via WhatsApp (083124457623)
+            </a>
+
+            <div class="social-links" aria-label="Tautan Media Sosial dan Kontak">
+              <!-- Instagram -->
+              <a
+                href="https://www.instagram.com/m.nnnda/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+                aria-label="Instagram Muhammad Nanda"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                <span>@m.nnnda</span>
+              </a>
+
+              <!-- LinkedIn (Ganti URL di bawah dengan tautan profil LinkedIn Anda jika sudah tersedia) -->
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+                aria-label="LinkedIn Muhammad Nanda"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <!-- Email -->
+              <a
+                href="mailto:mnandagolf@gmail.com"
+                class="social-card"
+                aria-label="Kirim Email ke Muhammad Nanda"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PESAN SECTION ================= -->
+    <section id="pesan" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Kirim Pesan</span>
+          <h2 class="section-title">Formulir Pesan WhatsApp</h2>
+          <p class="section-lead">
+            Isi formulir berikut untuk menyusun pesan dan mengirimkannya langsung ke WhatsApp saya.
+          </p>
+        </div>
+
+        <div class="form-card card reveal">
+          <form id="messageForm" novalidate>
+            <div class="form-group">
+              <label for="nama">Nama Lengkap <span class="required">*</span></label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Contoh: Budi Santoso"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="judul">Judul Pesan <span class="required">*</span></label>
+              <input
+                type="text"
+                id="judul"
+                name="judul"
+                placeholder="Contoh: Kerja Sama Proyek / Pertanyaan"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="isi">Isi Pesan <span class="required">*</span></label>
+              <textarea
+                id="isi"
+                name="isi"
+                rows="5"
+                placeholder="Tuliskan pesan Anda di sini..."
+                required
+              ></textarea>
+            </div>
+
+            <!-- Area notifikasi validasi / status form -->
+            <div id="formFeedback" class="form-feedback" role="alert" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Kirim Pesan ke WhatsApp
+            </button>
+
+            <p class="form-note">
+              Catatan: Website ini bersifat statis tanpa database. Pesan baru benar-benar terkirim setelah Anda menekan tombol kirim di aplikasi WhatsApp.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Muhammad Nanda — D4 Bisnis Digital, Politeknik Negeri Banjarmasin.</p>
+      <p class="footer-sub">Dibuat dengan HTML, CSS, dan Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Tombol Back to Top -->
+  <button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Kembali ke atas"
+    title="Kembali ke atas"
+  >
+    &#8593;
+  </button>
+
+  <!-- Menghubungkan file JavaScript utama -->
+  <script src="script.js"></script>
+</body>
+</html>
